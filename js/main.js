@@ -4,13 +4,13 @@
 
   // ---- Settings -----------------------------------------------------------
   // Couple, as shown in the WhatsApp RSVP message.
-  var COUPLE = 'Amreen & Faisal';
+  var COUPLE = 'Nawaz & Sugra';
   // WhatsApp number that receives RSVPs, digits only with country code (e.g. '919876543210').
   // Leave empty to let the guest pick the chat in WhatsApp themselves.
   var RSVP_WHATSAPP = '918075988090';
   // The moment the countdown counts down to (the Nikah), in IST.
-  var NIKAH_AT = new Date('2027-12-24T20:00:00+05:30');
-  var NIKAH_LABEL = '24 Dec 2027';
+  var NIKAH_AT = new Date('2027-01-09T12:15:00+05:30');
+  var NIKAH_LABEL = '9 Jan 2027';
   // DEMO TEMPLATE: both are empty, so an RSVP is never stored anywhere — the form
   // simply runs through to the thank-you. To collect real RSVPs, point these at your
   // own Supabase table (insert-only; read back on /dashboard with the passcode).
